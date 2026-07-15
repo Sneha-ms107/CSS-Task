@@ -1,0 +1,21 @@
+*{
+  margin:0;
+}
+
+.box{
+  width:450px;
+  background:lightblue;
+  border-left: 6px solid #555;
+  padding: 20px;
+}
+
+.info-badge {
+  background: lightblue;
+  border-radius: 20px;
+}
+
+.dismiss-btn {
+  border-radius: 20px;
+  display: flex;
+  justify-self:end;
+}

@@ -1,0 +1,19 @@
+h2{
+    font-size: 24px;
+}
+
+#featured-section  h2{
+    color: purple;
+}
+
+ .container  .text-content {
+  color: darkgray;
+} 
+
+#featured-section .text-content {
+  color: white;
+}
+
+.text-content + p  {
+  font-family: italic;
+} 

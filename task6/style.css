@@ -1,0 +1,17 @@
+.banner-container {
+  width:463px;
+  background: gray;
+  border-left: 5px solid darkblue;
+  margin: 40px auto;
+  padding: 16px;
+}
+
+.status-pill {
+  display: inline-block;
+  background: darkblue;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
